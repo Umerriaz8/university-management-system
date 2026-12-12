@@ -1,0 +1,1 @@
+<?php $_GET['module']='teachers'; require 'manage.php'; ?>

@@ -1,0 +1,9 @@
+# Local environment / secrets
+.env
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Local uploads
+uploads/
